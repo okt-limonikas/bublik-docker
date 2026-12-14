@@ -68,9 +68,9 @@ ANALYTICS_DB_PATH = os.getenv('ANALYTICS_DB_PATH', '/app/bublik/analytics/analyt
 AI_CHAT_ENABLED = os.getenv('AI_CHAT_ENABLED', '0').lower() in ('1', 'true', 'yes')
 # The write and admin tools of the AI chat and of the MCP server
 AI_CHAT_WRITE_TOOLS_ENABLED = (
-    os.getenv('AI_CHAT_WRITE_TOOLS_ENABLED', '1').lower() in ('1', 'true', 'yes')
+    os.getenv('AI_CHAT_WRITE_TOOLS_ENABLED', '0').lower() in ('1', 'true', 'yes')
 )
-MCP_WRITE_TOOLS_ENABLED = os.getenv('MCP_WRITE_TOOLS_ENABLED', '1').lower() in ('1', 'true', 'yes')
+MCP_WRITE_TOOLS_ENABLED = os.getenv('MCP_WRITE_TOOLS_ENABLED', '0').lower() in ('1', 'true', 'yes')
 
 if ANALYTICS_ENABLED:
     INSTALLED_APPS.append('bublik.analytics')
