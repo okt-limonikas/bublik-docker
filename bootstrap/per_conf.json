@@ -5,7 +5,7 @@
   "UI_VERSION": 2,
   "EMAIL_ADMINS": ["bublik@ts-factory.io"],
   "EMAIL_TIMEOUT": 60,
-  "EMAIL_USE_TLS": true,
+  "EMAIL_USE_TLS": false,
   "RUN_KEY_METAS": ["START_TIMESTAMP", "CFG"],
   "DASHBOARD_DATE": "CAMPAIGN_DATE",
   "RUN_STATUS_META": "RUN_STATUS",
