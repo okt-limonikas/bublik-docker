@@ -9,26 +9,28 @@
   "RUN_KEY_METAS": ["START_TIMESTAMP", "CFG"],
   "DASHBOARD_DATE": "CAMPAIGN_DATE",
   "RUN_STATUS_META": "RUN_STATUS",
-  "DASHBOARD_HEADER": [
+  "DASHBOARD_COLUMNS": [
     {
-      "key": "status",
-      "label": "Status"
+      "key": "Status"
     },
     {
       "key": "total",
-      "label": "Total"
+      "label": "Total",
+      "payload": "go_log"
     },
     {
       "key": "unexpected",
-      "label": "NOK"
+      "label": "NOK",
+      "payload": "go_run_failed"
     },
     {
       "key": "progress",
-      "label": "Progress"
+      "label": "Progress",
+      "formatting": "percent"
     },
     {
-      "key": "notes",
-      "label": "Notes"
+      "key": "Notes",
+      "payload": "go_bug"
     }
   ],
   "METADATA_ON_PAGES": ["Configuration"],
@@ -39,6 +41,5 @@
   "DASHBOARD_DEFAULT_MODE": "two_days_two_columns",
   "EMAIL_PROJECT_WATCHERS": [],
   "RUN_STATUS_BY_NOK_BORDERS": [20, 80],
-  "FILES_TO_GENERATE_METADATA": ["meta_data.txt"],
   "NOT_PERMISSION_REQUIRED_ACTIONS": []
 }

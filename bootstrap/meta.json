@@ -1,79 +1,74 @@
-[
-  {
+{
+  "Test Suite": {
     "type": "label",
-    "category": "Test Suite",
     "set-comment": "Label with category test suite name",
     "set-patterns": ["TS_NAME"]
   },
-  {
+  "Configuration": {
     "type": "label",
-    "category": "Configuration",
     "set-comment": "Label with category Configuration",
     "set-patterns": ["CFG"]
   },
-  {
+  "Variant": {
     "type": "label",
-    "category": "Variant",
     "set-comment": "Label with category variant",
-    "set-patterns": ["MODE|RX_DATAPATH|TX_DATAPATH"]
+    "set-patterns": ["MODE", "RX_DATAPATH", "TX_DATAPATH"]
   },
-  {
+  "IUT": {
     "type": "label",
-    "category": "IUT",
     "set-comment": "Label with category Implementation Under Testing",
     "set-patterns": ["IUT"]
   },
-  {
+  "Branch": {
     "type": "branch",
-    "category": "Branch",
     "set-comment": "Label with category Branch",
     "set-patterns": ["DPDK_BRANCH"]
   },
-  {
+  "Status": {
     "type": "label",
-    "category": "Status",
     "set-comment": "Label with category Status",
     "set-patterns": ["RUN_STATUS"]
   },
-  {
+  "Notes": {
     "type": "note",
-    "category": "Notes",
     "set-comment": "Compromised mark and other session details",
-    "set-patterns": ["compromised|detail"]
+    "set-patterns": ["compromised", "detail"]
   },
-  {
+  "nics": {
     "type": "tag",
-    "category": "nics",
     "set-comment": "NIC type",
     "set-patterns": ["pci-.+$"],
     "set-priority": 2
   },
-  {
+  "datapaths": {
     "type": "tag",
-    "category": "datapaths",
     "set-comment": "Tested datapath if applicable",
-    "set-patterns": ["tx-datapath-.+|rx-datapath-.+$"],
+    "set-patterns": ["tx-datapath-.+", "rx-datapath-.+$"],
     "set-priority": 3
   },
-  {
+  "fw-variants": {
     "type": "tag",
-    "category": "fw-variants",
     "set-comment": "FW variant information",
-    "set-patterns": ["tx-.+|rx-.+$"],
+    "set-patterns": ["tx-.+", "rx-.+$"],
     "set-priority": 4
   },
-  {
+  "drivers": {
     "type": "tag",
-    "category": "drivers",
     "set-comment": "Kernel driver",
     "set-patterns": [
-      "vfio-pci|igb_uio|uio_pci_generic|virtio-pci|igb|sfc|sfc_ef100|xlnx_efct$"
+      "vfio-pci",
+      "igb_uio",
+      "uio_pci_generic",
+      "virtio-pci",
+      "igb",
+      "sfc",
+      "sfc_ef100",
+      "xlnx_efct$"
     ],
     "set-priority": 1
   },
-  {
+  "irrelevant_tag": {
     "type": "tag",
-    "category": "irrelevant_tag",
     "set-priority": 10
   }
-]
+}
